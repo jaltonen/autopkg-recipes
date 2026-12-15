@@ -34,17 +34,19 @@
 </dict>
 
 
-        <dict>
-        	<key>Processor</key>
-        	<string>URLDownloader</string>
-        	<key>Arguments</key>
-        	<dict>
-        	   <key>url</key>
-        	   <string>https://origin.pfultd.com/downloads/ss/sshinst/m-%major%%minor%%patch%/MacSSHOfflineInstaller_%major%_%minor%_%patch%.dmg</string>
-        	   <key>filename</key>
-        	   <string>%NAME%.dmg</string>
-        	</dict>
-        </dict>
+<dict>
+    <key>Processor</key>
+    <string>URLDownloader</string>
+    <key>Arguments</key>
+    <dict>
+        <key>filename</key>
+        <string>%NAME%-%version%.dmg</string>
+        <key>url</key>
+        <string>%url%</string>
+    </dict>
+</dict>
+
+        
         <dict>
             <key>Processor</key>
             <string>Copier</string>
