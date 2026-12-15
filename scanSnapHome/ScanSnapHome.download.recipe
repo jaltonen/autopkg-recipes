@@ -19,17 +19,20 @@
 	<string>2.0.0</string>
 	<key>Process</key>
 	<array>
+        
+        
         <dict>
     <key>Processor</key>
     <string>URLTextSearcher</string>
     <key>Arguments</key>
     <dict>
         <key>url</key>
-        <string>%CHECK_PAGE_URL%</string>
+        <string>https://ricoh.com</string>
         <key>re_pattern</key>
         <string>wdlDownloadCheck\('SSHOfflineInstaller',\s*'SSHOfflineInstaller',\s*'(?P&lt;version&gt;4\.1\.[\d.]+)',\s*'SetupProgram',\s*'Free',\s*'(?P&lt;url&gt;https://[^']+MacSSHOfflineInstaller_[^']+\.dmg)'</string>
     </dict>
 </dict>
+
 
         <dict>
         	<key>Processor</key>
