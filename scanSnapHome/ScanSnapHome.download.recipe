@@ -27,7 +27,7 @@
     <key>Arguments</key>
     <dict>
         <key>url</key>
-        <string>https://ricoh.com</string>
+        <string>%SEARCH_URL%</string>
         <key>re_pattern</key>
         <string>wdlDownloadCheck\('SSHOfflineInstaller',\s*'SSHOfflineInstaller',\s*'(?P&lt;version&gt;4\.1\.[\d.]+)',\s*'SetupProgram',\s*'Free',\s*'(?P&lt;url&gt;https://[^']+MacSSHOfflineInstaller_[^']+\.dmg)'</string>
     </dict>
