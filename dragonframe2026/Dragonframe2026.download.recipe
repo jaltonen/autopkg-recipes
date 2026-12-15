@@ -11,7 +11,7 @@
         <key>NAME</key>
         <string>Dragonframe</string>
         <key>CHECK_PAGE_URL</key>
-        <string>https://dragonframe.com</string>
+        <string>https://dragonframe.com/downloads/</string>
         <key>CHECK_PAGE_PATTERN</key>
         <string>(?P&lt;url&gt;https://www\.dragonframe\.com/download/Dragonframe_(?P&lt;version&gt;20\d{2}\.[\d.]+)\.pkg)</string>
         <key>USER_AGENT</key>
