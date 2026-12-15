@@ -20,21 +20,17 @@
 	<key>Process</key>
 	<array>
         <dict>
-            <key>Processor</key>
-            <string>URLTextSearcher</string>
-            <key>Arguments</key>
-            <dict>
-                <key>url</key>
-                <string>%SEARCH_URL%</string>
-                <key>request_headers</key>
-                <dict>
-                        <key>user-agent</key>
-                        <string>%USER_AGENT%</string>
-                </dict>
-                <key>re_pattern</key>
-                <string>ScanSnap Home Offline Installer (?P&lt;major&gt;[\d])\.(?P&lt;minor&gt;[\d]+)\.(?P&lt;patch&gt;[\d]+)</string>
-            </dict>
-        </dict>
+    <key>Processor</key>
+    <string>URLTextSearcher</string>
+    <key>Arguments</key>
+    <dict>
+        <key>url</key>
+        <string>%CHECK_PAGE_URL%</string>
+        <key>re_pattern</key>
+        <string>wdlDownloadCheck\('SSHOfflineInstaller',\s*'SSHOfflineInstaller',\s*'(?P&lt;version&gt;4\.1\.[\d.]+)',\s*'SetupProgram',\s*'Free',\s*'(?P&lt;url&gt;https://[^']+MacSSHOfflineInstaller_[^']+\.dmg)'</string>
+    </dict>
+</dict>
+
         <dict>
         	<key>Processor</key>
         	<string>URLDownloader</string>
